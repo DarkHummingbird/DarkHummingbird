@@ -77,4 +77,4 @@
 
 欢迎交流 AI 产品、Agent 与生成式内容方向的工作机会。 [1194867321@qq.com](mailto:1194867321@qq.com)
 
-<img src="./assets/contributions.svg" width="100%" alt="贪吃蛇沿过去一年的 GitHub 贡献日历移动" />
+<p align="center"><img src="./assets/contributions.svg" width="240" alt="贪吃蛇沿最近 14 周的 GitHub 贡献日历移动" /><br><sub>GitHub · 最近 14 周</sub></p>

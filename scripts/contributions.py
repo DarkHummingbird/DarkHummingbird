@@ -6,6 +6,7 @@ from pathlib import Path
 
 weeks = json.load(sys.stdin)['data']['user']['contributionsCollection']['contributionCalendar']['weeks']
 assert 51 <= len(weeks) <= 54
+weeks = weeks[-14:]
 days = {(i, (date.fromisoformat(day['date']).weekday()+1)%7): int(day['contributionCount'])
         for i, week in enumerate(weeks) for day in week['contributionDays']}
 active = {p for p, value in days.items() if value > 0}
@@ -32,7 +33,7 @@ def pct(i):
 def pos(p):
     return (10+p[0]*16, 10+p[1]*16)
 svg = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} 128" role="img">',
-       '<title>过去一年 GitHub 贡献日历</title>']
+       '<title>最近 14 周 GitHub 贡献日历</title>']
 css = ['.trail{opacity:0}.cell{fill:#e9eff5}@media(prefers-color-scheme:dark){.cell{fill:#213040}}',
        '@media(prefers-reduced-motion:no-preference){',
        f'.trail{{animation:run {duration:.2f}s linear infinite}}',

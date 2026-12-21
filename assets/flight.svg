@@ -9,8 +9,8 @@
 <style>
 text{font-family:Arial,Helvetica,sans-serif}.mono{font-family:Menlo,Consolas,monospace}
 @media(prefers-reduced-motion:no-preference){
-.float{animation:hover 5s ease-in-out infinite}.dash{animation:track 18s linear infinite}.spark{animation:glint 3s ease-in-out infinite}
-@keyframes hover{50%{transform:translateY(-7px)}}@keyframes track{to{stroke-dashoffset:-240}}@keyframes glint{50%{opacity:.32}}}
+.wing{transform-origin:893px 200px;animation:beat 2.8s ease-in-out infinite}.spark:nth-of-type(2n){animation-delay:-1.4s}.spark:nth-of-type(3n){animation-delay:-.6s}@keyframes beat{0%,60%,100%{transform:rotate(0deg)}15%,43%{transform:rotate(4deg)}29%{transform:rotate(-1deg)}}.float{animation:hover 4s ease-in-out infinite}.dash{animation:track 12s linear infinite}.spark{animation:glint 3s ease-in-out infinite}
+@keyframes hover{50%{transform:translateY(-10px)}}@keyframes track{to{stroke-dashoffset:-240}}@keyframes glint{50%{opacity:.32}}}
 </style></defs>
 <rect width="1200" height="370" rx="23" fill="url(#sky)"/><rect width="1200" height="370" rx="23" fill="url(#grid)"/>
 <circle cx="1140" cy="34" r="0.7" fill="#a4daff" opacity=".5"/>
@@ -142,14 +142,14 @@ text{font-family:Arial,Helvetica,sans-serif}.mono{font-family:Menlo,Consolas,mon
 <path d="M947 148L952 179 918 222Z" fill="#fc7351"/>
 <path d="M982 136L1134 98 998 139Z" fill="#acebff"/>
 <circle cx="969" cy="129" r="5" fill="#f4ffff"/><circle cx="970" cy="130" r="2.8" fill="#0b2238"/>
-<path d="M893 200L850 104 662 26 742 127 811 180Z" fill="url(#jade)"/>
+<g class="wing"><path d="M893 200L850 104 662 26 742 127 811 180Z" fill="url(#jade)"/>
 <path d="M893 200L850 104 662 26 808 113Z" fill="#bafef3"/>
 <path d="M893 200L808 113 662 26 762 125Z" fill="#39c9d8"/>
 <path d="M893 200L747 126 694 80 746 157Z" fill="#2687ca"/>
 <path d="M893 200L717 127 795 190Z" fill="url(#plume)"/>
 <path d="M893 200L754 174 830 211Z" fill="#5556dd"/>
 <path d="M893 200L850 104 808 113Z" fill="#61edcf"/>
-<path d="M893 200L808 113 762 125Z" fill="#0aaab7"/>
+<path d="M893 200L808 113 762 125Z" fill="#0aaab7"/></g>
 </g>
 <path class="spark" transform="translate(1141 96) scale(1.5)" d="M0-12 Q1-1 9 0 Q1 1 0 12 Q-1 1-9 0 Q-1-1 0-12" fill="#ffc879"/>
 <path class="spark" transform="translate(688 209) scale(0.8)" d="M0-12 Q1-1 9 0 Q1 1 0 12 Q-1 1-9 0 Q-1-1 0-12" fill="#58ebdc"/>

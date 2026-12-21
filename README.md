@@ -8,28 +8,28 @@
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/DarkHummingbird/inreel-short-film-workbench"><img src="./assets/inreel.png" width="100%" alt="引幕 · 短片制作台项目工作区"></a><br>
+<td width="50%" valign="top"><a href="https://darkhummingbird.github.io/showcase/inreel/"><img src="./assets/inreel.png" width="100%" alt="引幕 · 短片制作台项目工作区"></a><br>
 <strong>引幕 InReel · AI 短剧创作</strong><br>
 把剧本拆成分镜，让角色设定和参考图随镜头流转。某一镜动作不连贯时，编导可以单独重做并对比版本。<br>
 <code>Multi-Agent</code> <code>视频生成</code><br>
-<a href="https://github.com/DarkHummingbird/inreel-short-film-workbench#readme">查看个人重制版 ↗</a></td>
+<a href="https://darkhummingbird.github.io/showcase/inreel/"><strong>观看演示</strong></a> · <a href="https://github.com/DarkHummingbird/inreel-short-film-workbench">源码</a></td>
 <td width="50%" valign="top"><a href="https://darkhummingbird.github.io/shiguang-studio/"><img src="./assets/shiguang-studio.png" width="100%" alt="拾光 · 运营工作台今日简报"></a><br>
 <strong>拾光 Studio · 电商内容运营</strong><br>
 从热点和竞品中找选题，运营确认卖点后生成抖音分镜和小红书图文。发布后可追溯到选题依据和成稿版本。<br>
 <code>AI 选题</code> <code>内容复盘</code><br>
-<a href="https://darkhummingbird.github.io/shiguang-studio/">在线体验 ↗</a> · <a href="https://github.com/DarkHummingbird/shiguang-studio">项目仓库</a></td>
+<a href="https://darkhummingbird.github.io/shiguang-studio/"><strong>在线演示</strong></a> · <a href="https://github.com/DarkHummingbird/ai-pm-skills/tree/main/projects/shiguang">Skills</a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/DarkHummingbird/tiktok-shop-workbench"><img src="./assets/tiktok-shop-workbench.png" width="100%" alt="TikTok Shop · 商品视频分镜与口播编辑器"></a><br>
+<td width="50%" valign="top"><a href="https://darkhummingbird.github.io/showcase/shop/"><img src="./assets/tiktok-shop-workbench.png" width="100%" alt="TikTok Shop · 商品视频分镜与口播编辑器"></a><br>
 <strong>TikTok Shop · 商品视频工作台</strong><br>
 一套商品图，分别为多个账号制作开箱、演示或对话视频。逐镜调整构图、时长和口播，保留已送审的版本。<br>
 <code>图生视频</code> <code>镜头编辑</code><br>
-<a href="https://github.com/DarkHummingbird/tiktok-shop-workbench/blob/main/docs/shop-workbench/assets/readme/desk-demo.mp4">看 15 秒样片 ↗</a> · <a href="https://github.com/DarkHummingbird/tiktok-shop-workbench#readme">制作流程</a></td>
-<td width="50%" valign="top"><a href="https://github.com/DarkHummingbird/replay-game-studio"><img src="./assets/replay-game-studio.png" width="100%" alt="一录即玩 · 从录屏创建可试玩的游戏"></a><br>
+<a href="https://darkhummingbird.github.io/showcase/shop/"><strong>实拍参考</strong></a> · <a href="https://darkhummingbird.github.io/showcase/shop/#editor">分镜</a></td>
+<td width="50%" valign="top"><a href="https://darkhummingbird.github.io/showcase/replay/"><img src="./assets/replay-game-studio.png" width="100%" alt="一录即玩 · 从录屏创建可试玩的游戏"></a><br>
 <strong>一录即玩 · 游戏制作 Agent</strong><br>
 从录屏提取操作和胜负规则，先生成两关让玩家试手感。玩家能用自然语言改玩法，确认后再扩展整组关卡。<br>
 <code>多模态理解</code> <code>Coding Agent</code><br>
-<a href="https://github.com/DarkHummingbird/replay-game-studio/blob/main/README.zh-CN.md">查看 macOS 版 ↗</a></td>
+<a href="https://darkhummingbird.github.io/showcase/replay/"><strong>两关试玩</strong></a> · <a href="https://darkhummingbird.github.io/showcase/replay/#app">流程</a></td>
 </tr>
 </table>
 

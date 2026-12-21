@@ -19,7 +19,7 @@ jobs:
           gh api graphql -f query='query{user(login:"DarkHummingbird"){contributionsCollection{contributionCalendar{weeks{contributionDays{date contributionCount}}}}}}' | python3 scripts/contributions.py
       - name: Publish changed calendar only
         run: |
-          git add assets/contributions.svg
+          git add assets/activity-14w.svg
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

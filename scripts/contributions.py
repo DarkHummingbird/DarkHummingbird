@@ -57,4 +57,4 @@ for j in reversed(range(6)):
     delay=j*.9*duration/(len(route)+8)
     svg.append(f'<rect class="trail" width="12" height="12" rx="4" fill="{color}" style="animation-delay:{delay:.3f}s"/>')
 svg.append('</svg>')
-Path('assets/contributions.svg').write_text('\n'.join(svg)+'\n')
+Path('assets/activity-14w.svg').write_text('\n'.join(svg)+'\n')

@@ -126,6 +126,7 @@
 <rect class="cell" x="218" y="58" width="12" height="12" rx="3"/>
 <rect class="cell" x="218" y="74" width="12" height="12" rx="3"/>
 <rect class="c42" x="218" y="74" width="12" height="12" rx="3" fill="#27ba9e"/>
+<rect class="cell" x="218" y="90" width="12" height="12" rx="3"/>
 <rect class="trail" width="12" height="12" rx="4" fill="#74d3d8" style="animation-delay:0.519s"/>
 <rect class="trail" width="12" height="12" rx="4" fill="#55bcd9" style="animation-delay:0.415s"/>
 <rect class="trail" width="12" height="12" rx="4" fill="#53a2e1" style="animation-delay:0.312s"/>

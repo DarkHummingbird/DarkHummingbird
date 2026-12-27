@@ -9,10 +9,10 @@
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://darkhummingbird.github.io/inreel-short-film-workbench/"><img src="./assets/inreel.png" width="100%" alt="引幕 · 短片制作台项目工作区"></a><br>
-<strong>引幕 InReel · AI 短剧创作</strong><br>
+<a href="https://darkhummingbird.github.io/inreel-short-film-workbench/"><strong>引幕 InReel · AI 短剧创作</strong></a><br>
 把剧本拆成分镜，让角色设定和参考图随镜头流转。某一镜动作不连贯时，编导可以单独重做并对比版本。<br>
 <code>Multi-Agent</code> <code>视频生成</code><br>
-<a href="https://darkhummingbird.github.io/inreel-short-film-workbench/"><strong>项目主页</strong></a> · <a href="https://github.com/DarkHummingbird/inreel-short-film-workbench">源码</a></td>
+<a href="https://darkhummingbird.github.io/inreel-short-film-workbench/"><strong>在线演示</strong></a> · <a href="https://github.com/DarkHummingbird/inreel-short-film-workbench">源码</a></td>
 <td width="50%" valign="top"><a href="https://darkhummingbird.github.io/shiguang-studio/"><img src="./assets/shiguang-studio.png" width="100%" alt="拾光 · 运营工作台今日简报"></a><br>
 <strong>拾光 Studio · 电商内容运营</strong><br>
 从热点和竞品中找选题，运营确认卖点后生成抖音分镜和小红书图文。发布后可追溯到选题依据和成稿版本。<br>
@@ -21,10 +21,10 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://darkhummingbird.github.io/tiktok-shop-workbench/"><img src="./assets/tiktok-shop-workbench.png" width="100%" alt="TikTok Shop · 商品视频分镜与口播编辑器"></a><br>
-<strong>TikTok Shop · 商品视频工作台</strong><br>
+<a href="https://darkhummingbird.github.io/tiktok-shop-workbench/"><strong>TikTok Shop · 商品视频工作台</strong></a><br>
 一套商品图，分别为多个账号制作开箱、演示或对话视频。逐镜调整构图、时长和口播，保留已送审的版本。<br>
 <code>图生视频</code> <code>镜头编辑</code><br>
-<a href="https://darkhummingbird.github.io/tiktok-shop-workbench/"><strong>项目主页</strong></a> · <a href="https://github.com/DarkHummingbird/tiktok-shop-workbench">源码</a></td>
+<a href="https://darkhummingbird.github.io/tiktok-shop-workbench/"><strong>在线演示</strong></a> · <a href="https://github.com/DarkHummingbird/tiktok-shop-workbench">源码</a></td>
 <td width="50%" valign="top"><a href="https://darkhummingbird.github.io/showcase/replay/"><img src="./assets/replay-game-studio.png" width="100%" alt="一录即玩 · 从录屏创建可试玩的游戏"></a><br>
 <strong>一录即玩 · 游戏制作 Agent</strong><br>
 从录屏提取操作和胜负规则，先生成两关让玩家试手感。玩家能用自然语言改玩法，确认后再扩展整组关卡。<br>
